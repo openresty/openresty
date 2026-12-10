@@ -682,6 +682,11 @@ if [ "$main_ver" = "1.27.1" ]; then
         echo "$info_txt applying the patch for nginx security advisory (CVE-2026-$cve)"
         patch -p1 < $root/patches/nginx/$main_ver/nginx-$main_ver-CVE-2026-$cve.patch || exit 1
     done
+
+    for cve in 132779 137663 141128 141132 141133 141135 141138; do
+        echo "$info_txt applying the patch for nginx security advisory (CVE-2026-$cve)"
+        patch -p1 < $root/patches/nginx/$main_ver/nginx-$main_ver-CVE-2026-$cve.patch || exit 1
+    done
 fi
 
 
