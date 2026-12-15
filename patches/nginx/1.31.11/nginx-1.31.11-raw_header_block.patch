@@ -1,0 +1,152 @@
+diff --git a/src/http/ngx_http.h b/src/http/ngx_http.h
+index fdbd1a208..40d7e2666 100644
+--- a/src/http/ngx_http.h
++++ b/src/http/ngx_http.h
+@@ -126,6 +126,9 @@ ngx_int_t ngx_http_parse_chunked(ngx_http_request_t *r, ngx_buf_t *b,
+ 
+ ngx_http_request_t *ngx_http_create_request(ngx_connection_t *c);
+ ngx_int_t ngx_http_process_request_uri(ngx_http_request_t *r);
++ngx_int_t ngx_http_raw_header_block_add(ngx_http_request_t *r, ngx_str_t *name,
++    ngx_str_t *value);
++ngx_int_t ngx_http_raw_header_block_end(ngx_http_request_t *r);
+ void ngx_http_process_request(ngx_http_request_t *r);
+ void ngx_http_update_location_config(ngx_http_request_t *r);
+ void ngx_http_handler(ngx_http_request_t *r);
+diff --git a/src/http/ngx_http_request.c b/src/http/ngx_http_request.c
+index 4177c4de8..e3d1542e5 100644
+--- a/src/http/ngx_http_request.c
++++ b/src/http/ngx_http_request.c
+@@ -1596,6 +1596,55 @@ ngx_http_process_request_headers(ngx_event_t *rev)
+ }
+ 
+ 
++ngx_int_t
++ngx_http_raw_header_block_add(ngx_http_request_t *r, ngx_str_t *name,
++    ngx_str_t *value)
++{
++    u_char  *p;
++
++    if (r->raw_header_block.elts == NULL
++        && ngx_array_init(&r->raw_header_block, r->pool, 512, 1) != NGX_OK)
++    {
++        return NGX_ERROR;
++    }
++
++    p = ngx_array_push_n(&r->raw_header_block,
++                         name->len + value->len
++                         + (sizeof(": ") - 1) + (sizeof(CRLF) - 1));
++    if (p == NULL) {
++        return NGX_ERROR;
++    }
++
++    p = ngx_cpymem(p, name->data, name->len);
++    *p++ = ':'; *p++ = ' ';
++
++    p = ngx_cpymem(p, value->data, value->len);
++    *p++ = CR; *p++ = LF;
++
++    return NGX_OK;
++}
++
++
++ngx_int_t
++ngx_http_raw_header_block_end(ngx_http_request_t *r)
++{
++    u_char  *p;
++
++    if (r->raw_header_block.elts == NULL) {
++        return NGX_OK;
++    }
++
++    p = ngx_array_push_n(&r->raw_header_block, sizeof(CRLF) - 1);
++    if (p == NULL) {
++        return NGX_ERROR;
++    }
++
++    *p++ = CR; *p++ = LF;
++
++    return NGX_OK;
++}
++
++
+ static ssize_t
+ ngx_http_read_request_header(ngx_http_request_t *r)
+ {
+diff --git a/src/http/ngx_http_request.h b/src/http/ngx_http_request.h
+index a20496283..038c469ac 100644
+--- a/src/http/ngx_http_request.h
++++ b/src/http/ngx_http_request.h
+@@ -9,6 +9,8 @@
+ #define _NGX_HTTP_REQUEST_H_INCLUDED_
+ 
+ 
++#define NGX_HTTP_RAW_HEADER_BLOCK          1
++
+ #define NGX_HTTP_MAX_URI_CHANGES           10
+ #define NGX_HTTP_MAX_SUBREQUESTS           50
+ #define NGX_HTTP_MAX_BLOCKED               250
+@@ -408,6 +410,7 @@ struct ngx_http_request_s {
+     ngx_buf_t                        *header_in;
+ 
+     ngx_http_headers_in_t             headers_in;
++    ngx_array_t                       raw_header_block;
+     ngx_http_headers_out_t            headers_out;
+ 
+     ngx_http_request_body_t          *request_body;
+diff --git a/src/http/v2/ngx_http_v2.c b/src/http/v2/ngx_http_v2.c
+index 23b72f2dd..d579b2106 100644
+--- a/src/http/v2/ngx_http_v2.c
++++ b/src/http/v2/ngx_http_v2.c
+@@ -1768,6 +1768,12 @@ ngx_http_v2_state_process_header(ngx_http_v2_connection_t *h2c, u_char *pos,
+     r = h2c->state.stream->request;
+     fc = r->connection;
+ 
++    if (ngx_http_raw_header_block_add(r, &header->name, &header->value)
++        != NGX_OK)
++    {
++        return ngx_http_v2_connection_error(h2c, NGX_HTTP_V2_INTERNAL_ERROR);
++    }
++
+     /* TODO Optimization: validate headers while parsing. */
+     if (ngx_http_v2_validate_header(r, header) != NGX_OK) {
+         ngx_http_finalize_request(r, NGX_HTTP_BAD_REQUEST);
+@@ -1909,6 +1915,11 @@ ngx_http_v2_state_header_complete(ngx_http_v2_connection_t *h2c, u_char *pos,
+     stream = h2c->state.stream;
+ 
+     if (stream) {
++        if (ngx_http_raw_header_block_end(stream->request) != NGX_OK) {
++            return ngx_http_v2_connection_error(h2c,
++                                                NGX_HTTP_V2_INTERNAL_ERROR);
++        }
++
+         ngx_http_v2_run_request(stream->request);
+     }
+ 
+diff --git a/src/http/v3/ngx_http_v3_request.c b/src/http/v3/ngx_http_v3_request.c
+index 8cef80b42..d893278ee 100644
+--- a/src/http/v3/ngx_http_v3_request.c
++++ b/src/http/v3/ngx_http_v3_request.c
+@@ -594,6 +594,11 @@ ngx_http_v3_process_request(ngx_event_t *rev)
+         }
+ 
+         if (rc == NGX_DONE) {
++            if (ngx_http_raw_header_block_end(r) != NGX_OK) {
++                ngx_http_close_request(r, NGX_HTTP_INTERNAL_SERVER_ERROR);
++                break;
++            }
++
+             if (ngx_http_v3_process_request_header(r) != NGX_OK) {
+                 break;
+             }
+@@ -632,6 +637,11 @@ ngx_http_v3_process_header(ngx_http_request_t *r, ngx_str_t *name,
+ 
+     r->v3_parse->header_limit -= len;
+ 
++    if (ngx_http_raw_header_block_add(r, name, value) != NGX_OK) {
++        ngx_http_close_request(r, NGX_HTTP_INTERNAL_SERVER_ERROR);
++        return NGX_ERROR;
++    }
++
+     if (ngx_http_v3_validate_header(r, name, value) != NGX_OK) {
+         ngx_http_finalize_request(r, NGX_HTTP_BAD_REQUEST);
+         return NGX_ERROR;
