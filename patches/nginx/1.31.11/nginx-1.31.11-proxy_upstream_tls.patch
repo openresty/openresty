@@ -1,0 +1,46 @@
+Proxy: initialize SSL contexts for dynamically enabled upstream TLS.
+
+balancer.set_upstream_tls(true) can enable TLS for a static HTTP proxy
+request. Configuration merging allocates ngx_ssl_t for such a location,
+but only initializes its SSL_CTX when the proxy target can use HTTPS.
+The upstream handshake then receives a NULL SSL_CTX and can crash in
+SSL_CTX_get_max_early_data().
+
+Initialize the upstream SSL context for every location with a proxy
+target, including static HTTP targets. Perform this after inheriting
+proxy settings for unnamed locations. Context creation, SSL option
+validation and cleanup remain in the configuration lifecycle, and
+locations without a proxy target do not create an SSL context.
+
+diff --git a/src/http/modules/ngx_http_proxy_module.c b/src/http/modules/ngx_http_proxy_module.c
+--- a/src/http/modules/ngx_http_proxy_module.c
++++ b/src/http/modules/ngx_http_proxy_module.c
+@@ -4003,10 +4003,6 @@
+     ngx_conf_merge_ptr_value(conf->ssl_conf_commands,
+                               prev->ssl_conf_commands, NULL);
+
+-    if (conf->ssl && ngx_http_proxy_set_ssl(cf, conf) != NGX_OK) {
+-        return NGX_CONF_ERROR;
+-    }
+-
+ #endif
+
+     ngx_conf_merge_ptr_value(conf->method, prev->method, NULL);
+@@ -4107,6 +4103,17 @@
+         conf->ssl = prev->ssl;
+ #endif
+     }
++
++#if (NGX_HTTP_SSL)
++
++    /* Balancer code can enable TLS even for a static HTTP proxy_pass. */
++    if ((conf->upstream.upstream || conf->proxy_lengths)
++        && ngx_http_proxy_set_ssl(cf, conf) != NGX_OK)
++    {
++        return NGX_CONF_ERROR;
++    }
++
++#endif
+
+     if (clcf->lmt_excpt && clcf->handler == NULL
+         && (conf->upstream.upstream || conf->proxy_lengths))
