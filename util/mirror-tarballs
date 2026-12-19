@@ -706,6 +706,13 @@ echo "$info_txt applying the reuseport_close_unused_fds patch for nginx"
 patch -p1 < $root/patches/nginx/$main_ver/nginx-$main_ver-reuseport_close_unused_fds.patch || exit 1
 echo
 
+answer=`$root/util/ver-ge "$main_ver" 1.31.11`
+if [ "$answer" = "Y" ]; then
+    echo "$info_txt applying the proxy_upstream_tls patch for nginx"
+    patch -p1 < $root/patches/nginx/$main_ver/nginx-$main_ver-proxy_upstream_tls.patch || exit 1
+    echo
+fi
+
 answer=`$root/util/ver-ge "$main_ver" 1.31.0`
 if [ $answer = "Y" ]; then
     # supress the memory leak warning in valgrind mode.
