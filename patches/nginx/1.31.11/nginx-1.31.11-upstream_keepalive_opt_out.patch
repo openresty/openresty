@@ -1,0 +1,28 @@
+diff --git a/src/http/ngx_http_upstream.h b/src/http/ngx_http_upstream.h
+--- a/src/http/ngx_http_upstream.h
++++ b/src/http/ngx_http_upstream.h
+@@ -131,6 +131,8 @@
+ #define NGX_HTTP_UPSTREAM_MODIFY        0x0040
+ #define NGX_HTTP_UPSTREAM_MAX_CONNS     0x0100
+
++#define NGX_HTTP_UPSTREAM_NO_DEFAULT_KEEPALIVE  0x0200
++
+
+ struct ngx_http_upstream_srv_conf_s {
+     ngx_http_upstream_peer_t         peer;
+diff --git a/src/http/modules/ngx_http_upstream_keepalive_module.c b/src/http/modules/ngx_http_upstream_keepalive_module.c
+--- a/src/http/modules/ngx_http_upstream_keepalive_module.c
++++ b/src/http/modules/ngx_http_upstream_keepalive_module.c
+@@ -545,6 +545,12 @@
+             continue;
+         }
+
++        if (kcf->max_cached == NGX_CONF_UNSET_UINT
++            && (uscfp[i]->flags & NGX_HTTP_UPSTREAM_NO_DEFAULT_KEEPALIVE))
++        {
++            continue;
++        }
++
+         ngx_conf_init_msec_value(kcf->time, 3600000);
+         ngx_conf_init_msec_value(kcf->timeout, 60000);
+         ngx_conf_init_uint_value(kcf->requests, 1000);
