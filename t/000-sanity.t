@@ -298,7 +298,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -307,7 +307,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -346,12 +346,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -391,7 +391,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -400,7 +400,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -439,12 +439,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -484,7 +484,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -493,7 +493,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -532,12 +532,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -577,7 +577,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -586,7 +586,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib -llua' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -625,12 +625,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -678,7 +678,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -717,12 +717,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -770,7 +770,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -809,12 +809,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1108,7 +1108,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../drizzle-nginx-module-0.1.15 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1117,7 +1117,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1156,12 +1156,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1202,7 +1202,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../drizzle-nginx-module-0.1.15 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1211,7 +1211,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1250,12 +1250,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1309,7 +1309,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../drizzle-nginx-module-0.1.15 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1318,7 +1318,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/opt/drizzle/lib:/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1357,12 +1357,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1402,7 +1402,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1411,7 +1411,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-cc=gcc-4.2 --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1450,12 +1450,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1498,7 +1498,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1507,7 +1507,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1546,12 +1546,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1592,7 +1592,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1601,7 +1601,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-cc=cl --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1640,12 +1640,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1701,7 +1701,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../ngx_postgres-1.2 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1710,7 +1710,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/opt/postgres/lib:/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1749,12 +1749,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1795,7 +1795,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1804,7 +1804,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1843,12 +1843,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -1919,7 +1919,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -1928,7 +1928,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -1967,12 +1967,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2012,7 +2012,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2021,7 +2021,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2060,12 +2060,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2105,7 +2105,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2114,7 +2114,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2153,12 +2153,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2198,7 +2198,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2207,7 +2207,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2246,12 +2246,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2291,7 +2291,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2300,7 +2300,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2339,12 +2339,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2384,7 +2384,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2393,7 +2393,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2432,12 +2432,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2480,7 +2480,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2489,7 +2489,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2528,12 +2528,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2577,7 +2577,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2586,7 +2586,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2625,12 +2625,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2670,7 +2670,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2679,7 +2679,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2716,12 +2716,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2761,7 +2761,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2770,7 +2770,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2809,11 +2809,11 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/resty-cli-0.36 && $(INSTALL) bin/* $(DESTDIR)/usr/local/openresty/bin/
@@ -2852,7 +2852,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2861,7 +2861,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2900,11 +2900,11 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -2944,7 +2944,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -2953,7 +2953,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -2990,11 +2990,11 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3034,7 +3034,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3043,7 +3043,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3078,12 +3078,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3123,7 +3123,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3132,7 +3132,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3169,12 +3169,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3210,7 +3210,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3219,7 +3219,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/tmp/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3256,12 +3256,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3301,7 +3301,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3310,7 +3310,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3349,12 +3349,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3394,7 +3394,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3403,7 +3403,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3442,12 +3442,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3487,7 +3487,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3496,7 +3496,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --add-module=/path/to/some/module --add-module=$OPENRESTY_DIR/../some/module --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3535,12 +3535,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3580,7 +3580,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3589,7 +3589,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-openssl=$OPENRESTY_DIR/../some/module --with-openssl-opt=-g --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3628,12 +3628,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3673,7 +3673,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3682,7 +3682,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3720,12 +3720,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3765,7 +3765,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3774,7 +3774,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3812,12 +3812,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3857,7 +3857,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3866,7 +3866,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3905,12 +3905,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -3951,7 +3951,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -3960,7 +3960,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -3999,12 +3999,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -4044,7 +4044,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4053,7 +4053,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-pcre=$OPENRESTY_DIR/../some/module --with-pcre-opt=-g --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4092,12 +4092,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -4137,7 +4137,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4146,7 +4146,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-zlib=$OPENRESTY_DIR/../some/module --with-zlib-opt=-g --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4185,12 +4185,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -4230,7 +4230,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4239,7 +4239,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-md5=$OPENRESTY_DIR/../some/module --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4278,12 +4278,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -4323,7 +4323,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4332,7 +4332,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-sha1=$OPENRESTY_DIR/../some/module --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4371,12 +4371,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -4416,7 +4416,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4425,7 +4425,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-libatomic=$OPENRESTY_DIR/../some/module --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4464,12 +4464,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -4509,7 +4509,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4518,7 +4518,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4556,12 +4556,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -4601,7 +4601,7 @@ sh ./configure --prefix=./nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4610,7 +4610,7 @@ sh ./configure --prefix=./nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4651,12 +4651,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)./bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)./bin/'
@@ -4696,7 +4696,7 @@ sh ./configure --prefix=./nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4705,7 +4705,7 @@ sh ./configure --prefix=./nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4746,12 +4746,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)./bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)./bin/'
@@ -4791,7 +4791,7 @@ sh ./configure --prefix=./nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4800,7 +4800,7 @@ sh ./configure --prefix=./nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -4841,12 +4841,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)./bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)./bin/'
@@ -4889,7 +4889,7 @@ sh ./configure --prefix=. \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4898,7 +4898,7 @@ sh ./configure --prefix=. \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
 cd ../..
@@ -4936,11 +4936,11 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=./lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)./'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)./'
@@ -4979,7 +4979,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -4988,7 +4988,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   '--with-pcre-opt=-g -foo -bar' $'--with-zlib-opt=-g hello, \'\\world' --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5027,12 +5027,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5072,7 +5072,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5081,7 +5081,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5120,12 +5120,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5165,7 +5165,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5174,7 +5174,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5213,12 +5213,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5258,7 +5258,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5267,7 +5267,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5306,12 +5306,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5351,7 +5351,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5360,7 +5360,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5399,12 +5399,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5444,7 +5444,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5453,7 +5453,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5492,12 +5492,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5537,7 +5537,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5546,7 +5546,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --sbin-path=/opt/blah/nginx --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5585,12 +5585,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5630,7 +5630,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5639,7 +5639,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --sbin-path=../bin/nginx --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5678,12 +5678,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5723,7 +5723,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
   --add-module=../memc-nginx-module-0.21 \
@@ -5731,7 +5731,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5770,12 +5770,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5873,7 +5873,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5882,7 +5882,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --add-dynamic-module=/path/to/some/module --add-dynamic-module=$OPENRESTY_DIR/../some/module --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -5921,12 +5921,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
@@ -5965,7 +5965,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../set-misc-nginx-module-0.34 \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -5974,7 +5974,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_preread_module
@@ -6020,7 +6020,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../form-input-nginx-module-0.12 \
   --add-module=../encrypted-session-nginx-module-0.11 \
   --add-module=../srcache-nginx-module-0.34 \
-  --add-module=../ngx_lua-0.10.32rc8 \
+  --add-module=../ngx_lua-0.10.32rc9 \
   --add-module=../ngx_lua_upstream-0.08 \
   --add-module=../headers-more-nginx-module-0.42 \
   --add-module=../array-var-nginx-module-0.07 \
@@ -6029,7 +6029,7 @@ sh ./configure --prefix=/usr/local/openresty/nginx \
   --add-module=../redis-nginx-module-0.41 \
   --add-module=../rds-json-nginx-module-0.17 \
   --add-module=../rds-csv-nginx-module-0.10 \
-  --add-module=../ngx_stream_lua-0.0.20rc4 \
+  --add-module=../ngx_stream_lua-0.0.20rc5 \
   --add-module=../lua-resty-openssl-aux-module-0.3.0 \
   --with-ld-opt='-Wl,-rpath,/usr/local/openresty/luajit/lib' \
   --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_ssl_module
@@ -6068,12 +6068,12 @@ install: all
 	cd $OPENRESTY_BUILD_DIR/lua-resty-websocket-0.16 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lock-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-lrucache-0.15 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc3 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-core-0.1.35rc4 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-upstream-healthcheck-0.10 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-limit-traffic-0.09 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-shell-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-resty-rsa-1.1.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
-	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.0 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
+	cd $OPENRESTY_BUILD_DIR/lua-resty-openssl-1.10.1 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	cd $OPENRESTY_BUILD_DIR/lua-tablepool-0.03 && $(MAKE) install DESTDIR=$(DESTDIR) LUA_LIB_DIR=/usr/local/openresty/lualib INSTALL='$(INSTALL)'
 	mkdir -p '$(DESTDIR)/usr/local/openresty/bin/'
 	cd $OPENRESTY_BUILD_DIR/opm-0.0.12 && $(INSTALL) bin/* '$(DESTDIR)/usr/local/openresty/bin/'
