@@ -132,6 +132,13 @@ if [ "$answer" = "Y" ]; then
     echo
 fi
 
+answer=`$root/util/ver-ge "$main_ver" 1.31.11`
+if [ "$answer" = "Y" ]; then
+    echo "$info_txt applying the builtin_error_page_color_scheme patch"
+    patch -p1 < $root/patches/nginx/$main_ver/nginx-$main_ver-builtin_error_page_color_scheme.patch || exit 1
+    echo
+fi
+
 answer=`$root/util/ver-ge "$main_ver" 1.11.2`
 if [ "$answer" = "Y" ]; then
     echo "$info_txt applying the delayed-posted-events patch"
